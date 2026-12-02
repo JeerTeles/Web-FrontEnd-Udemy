@@ -31,3 +31,10 @@ header .header__logo {
     color: #fff;
     text-decoration: none;
 }
+
+#main-title {
+    display: flex;
+    text-transform: uppercase;
+    justify-content: center;
+}
+
