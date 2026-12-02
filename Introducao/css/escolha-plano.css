@@ -36,5 +36,15 @@ header .header__logo {
     display: flex;
     text-transform: uppercase;
     justify-content: center;
+    margin: 40px;
 }
 
+#pricing {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.pricing__plan {
+    background-color: #20262C;
+}
