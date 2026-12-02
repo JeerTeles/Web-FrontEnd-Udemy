@@ -16,15 +16,14 @@ body {
 
    /* width: 80%;
     margin: auto;
-    
-   */
-    
+   */  
 }
 
 .header__logo {
     font-size: 36px;
     text-transform: uppercase;
     margin-left: 16px;
+    letter-spacing: 2px;
 }
 
 .header__nav ul{
@@ -60,44 +59,72 @@ a.header__nav--active {
 
 #pricing {
     display: flex;
-    justify-content: center;
-    gap: 10px;
+    /*justify-content: center;*/
+    gap: 16px;
 }
 
 .pricing__plan {
-    width: 250px;
-    height: 300px;
-    padding: 20px;
-    border-radius: 5px;
-    background-color: #20262C;
+    flex: 1;
+    background-color: #1f262c;
+    padding: 30px;
+    border-radius: 6px;
+    box-shadow: 0 5px 12px black;
+    display: flex;
+    flex-direction: column;
+
+    /*width: 250px;
+    height: 300px;*/ 
 }
 
-.pricing__plan .plan__title {
+.plan__title {
     text-transform: uppercase;
+    border-bottom: 2px solid #cbe300;
+    margin-top: 0;
+    padding-bottom: 10px;
+    letter-spacing: 2px;
 }
 
-.pricing__plan .pricing-plan__title {
-    font-weight: bold;
+.pricing__plan p {
+    margin-top: 0;
+}
+
+.pricing-plan__title {
+    font-size: 34px;
+}
+
+.pricing-plan__features {
+    margin: 0 0 35px;
+    color: #b2b2b2;
+    padding-left: 16px;
+    line-height: 1.8;
+    flex-grow: 1;
 }
 
 .pricing-plan__features li::marker {
-    color: #CBE200;
-}
-
-.pricing-plan__features li {
-    color: #4b535e;
-    line-height: 1.5;
+    color: #CBE300;
 }
 
 .pricing-plan-cta {
-    display: inline-flex;
+    text-decoration: none;
+    color: #0c1014;
+    background-color: #CBE300;
+    border-radius: 6px;
+    text-transform: uppercase;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 16px 10px;
+    text-align: center;
+
+    /*display: inline-flex;
     width: 80%;
     max-width: 200px;
     height: 40px;
-    color: #000;
     justify-content: center;
-    align-items: center;
-    border-radius: 5px;
-    text-decoration: none;
-    background-color: #CBE200;
+    align-items: center;*/
+}
+
+.pricing-plan-cta:hover {
+    outline: 2px solid #CBE300;
+    background-color: transparent;
+    color: #fff;
 }
