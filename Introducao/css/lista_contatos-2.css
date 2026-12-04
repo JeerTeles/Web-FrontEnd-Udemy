@@ -24,8 +24,8 @@ body {
   border-radius: 5px;
   text-align: center;
   box-shadow: 0 2px 8px rgb(0 0 0 / .2);
-   background-image: url('/Introducao/imagens_zips/lista-contatos/thumb02.jpg');
-   background-size: 100%;
+  background-image: url('/Introducao/imagens_zips/lista-contatos/thumb02.jpg');
+  background-size: 100%;
   background-repeat: no-repeat;
 }      
 
